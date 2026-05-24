@@ -1,0 +1,8 @@
+interface:
+  display_name: "Hermes Bill Photo Intelligence"
+  short_description: "Read bills and compare historical records."
+  brand_color: "#2563EB"
+  default_prompt: "Use $hermes-bill-photo-intelligence to explain this bill and compare it with historical data."
+
+policy:
+  allow_implicit_invocation: true

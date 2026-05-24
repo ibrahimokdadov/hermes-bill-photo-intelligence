@@ -1,0 +1,50 @@
+{
+  "merchant": "North Star Office Supply",
+  "bill_type": "office supplies invoice",
+  "date": "2026-05-21",
+  "currency": "USD",
+  "subtotal": 610.0,
+  "tax": 0.0,
+  "fees": 0.0,
+  "discounts": 0.0,
+  "total": 610.0,
+  "items": [
+    {
+      "name": "Printer paper A4",
+      "category": "office supplies",
+      "quantity": 5,
+      "unit_price": 19.0,
+      "line_total": 95.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "Gel pens pack",
+      "category": "office supplies",
+      "quantity": 2,
+      "unit_price": 33.0,
+      "line_total": 66.0,
+      "confidence": 0.94
+    },
+    {
+      "name": "Sticky notes",
+      "category": "office supplies",
+      "quantity": 4,
+      "unit_price": 18.5,
+      "line_total": 74.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Toner cartridge",
+      "category": "office supplies",
+      "quantity": 1,
+      "unit_price": 375.0,
+      "line_total": 375.0,
+      "confidence": 0.91
+    }
+  ],
+  "field_confidence": {
+    "merchant": 0.96,
+    "date": 0.92,
+    "total": 0.98
+  }
+}

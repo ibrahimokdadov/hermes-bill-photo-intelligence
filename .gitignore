@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.hermes-bill-ocr-tmp/
+data/
+attachments/
+*.db
+*.sqlite
+*.sqlite3

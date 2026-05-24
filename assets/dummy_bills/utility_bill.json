@@ -1,0 +1,34 @@
+{
+  "merchant": "Bright Grid Utility",
+  "bill_type": "electricity bill",
+  "date": "2026-05-22",
+  "currency": "USD",
+  "subtotal": 372.5,
+  "tax": 0.0,
+  "fees": 12.5,
+  "discounts": 0.0,
+  "total": 385.0,
+  "items": [
+    {
+      "name": "Home electricity",
+      "category": "utilities",
+      "quantity": 1,
+      "unit_price": 372.5,
+      "line_total": 372.5,
+      "confidence": 0.9
+    },
+    {
+      "name": "Service fee",
+      "category": "utilities",
+      "quantity": 1,
+      "unit_price": 12.5,
+      "line_total": 12.5,
+      "confidence": 0.86
+    }
+  ],
+  "field_confidence": {
+    "merchant": 0.94,
+    "date": 0.88,
+    "total": 0.96
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "storage": {
+    "type": "sqlite",
+    "path": "./data/hermes_bills.db",
+    "import_history_csv": "./assets/dummy_history.csv",
+    "attachments_dir": "./data/attachments"
+  },
+  "save_to_db": true,
+  "store_source_file": false
+}

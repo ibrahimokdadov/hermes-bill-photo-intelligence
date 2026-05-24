@@ -1,0 +1,11 @@
+date,merchant,bill_type,category,item,quantity,unit_price,line_total,currency
+2026-04-18,North Star Office Supply,office supplies invoice,office supplies,Printer paper A4,5,18.00,90.00,USD
+2026-04-18,North Star Office Supply,office supplies invoice,office supplies,Gel pens pack,2,32.00,64.00,USD
+2026-04-18,North Star Office Supply,office supplies invoice,office supplies,Sticky notes,4,18.50,74.00,USD
+2026-04-18,North Star Office Supply,office supplies invoice,office supplies,Toner cartridge,1,340.00,340.00,USD
+2026-05-01,North Star Office Supply,office supplies invoice,office supplies,Printer paper A4,5,18.00,90.00,USD
+2026-05-01,North Star Office Supply,office supplies invoice,office supplies,Gel pens pack,2,32.00,64.00,USD
+2026-05-01,North Star Office Supply,office supplies invoice,office supplies,Sticky notes,4,18.50,74.00,USD
+2026-05-01,North Star Office Supply,office supplies invoice,office supplies,Toner cartridge,1,340.00,340.00,USD
+2026-04-20,Bright Grid Utility,electricity bill,utilities,Home electricity,1,320.00,320.00,USD
+2026-05-20,Bright Grid Utility,electricity bill,utilities,Home electricity,1,345.00,345.00,USD
